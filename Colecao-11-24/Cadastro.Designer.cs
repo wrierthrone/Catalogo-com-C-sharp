@@ -37,13 +37,18 @@
             txtAltura = new TextBox();
             btnConfirmaCadastro = new Button();
             btnCancelaCadastro = new Button();
+            btnExcluir = new Button();
+            pictureBox1 = new PictureBox();
+            label4 = new Label();
+            btnCarregarImagem = new Button();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // txtNome
             // 
             txtNome.Location = new Point(124, 96);
             txtNome.Name = "txtNome";
-            txtNome.Size = new Size(111, 23);
+            txtNome.Size = new Size(165, 23);
             txtNome.TabIndex = 0;
             // 
             // lblCadastro
@@ -90,21 +95,21 @@
             // 
             txtIdade.Location = new Point(124, 141);
             txtIdade.Name = "txtIdade";
-            txtIdade.Size = new Size(111, 23);
+            txtIdade.Size = new Size(165, 23);
             txtIdade.TabIndex = 5;
             // 
             // txtAltura
             // 
             txtAltura.Location = new Point(124, 192);
             txtAltura.Name = "txtAltura";
-            txtAltura.Size = new Size(111, 23);
+            txtAltura.Size = new Size(165, 23);
             txtAltura.TabIndex = 6;
             // 
             // btnConfirmaCadastro
             // 
-            btnConfirmaCadastro.Location = new Point(56, 280);
+            btnConfirmaCadastro.Location = new Point(24, 320);
             btnConfirmaCadastro.Name = "btnConfirmaCadastro";
-            btnConfirmaCadastro.Size = new Size(109, 49);
+            btnConfirmaCadastro.Size = new Size(93, 38);
             btnConfirmaCadastro.TabIndex = 7;
             btnConfirmaCadastro.Text = "Cadastrar";
             btnConfirmaCadastro.UseVisualStyleBackColor = true;
@@ -112,20 +117,62 @@
             // 
             // btnCancelaCadastro
             // 
-            btnCancelaCadastro.Location = new Point(289, 280);
+            btnCancelaCadastro.Location = new Point(181, 320);
             btnCancelaCadastro.Name = "btnCancelaCadastro";
-            btnCancelaCadastro.Size = new Size(109, 49);
+            btnCancelaCadastro.Size = new Size(93, 38);
             btnCancelaCadastro.TabIndex = 8;
             btnCancelaCadastro.Text = "Cancelar";
             btnCancelaCadastro.UseVisualStyleBackColor = true;
             btnCancelaCadastro.Click += btnCancelaCadastro_Click;
+            // 
+            // btnExcluir
+            // 
+            btnExcluir.Location = new Point(494, 44);
+            btnExcluir.Name = "btnExcluir";
+            btnExcluir.Size = new Size(75, 23);
+            btnExcluir.TabIndex = 9;
+            btnExcluir.Text = "Excluir";
+            btnExcluir.UseVisualStyleBackColor = true;
+            btnExcluir.Click += btnExcluir_Click;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Location = new Point(336, 96);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(275, 262);
+            pictureBox1.TabIndex = 10;
+            pictureBox1.TabStop = false;
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Location = new Point(47, 235);
+            label4.Name = "label4";
+            label4.Size = new Size(51, 15);
+            label4.TabIndex = 11;
+            label4.Text = "Imagem";
+            label4.TextAlign = ContentAlignment.TopCenter;
+            // 
+            // btnCarregarImagem
+            // 
+            btnCarregarImagem.Location = new Point(124, 231);
+            btnCarregarImagem.Name = "btnCarregarImagem";
+            btnCarregarImagem.Size = new Size(75, 23);
+            btnCarregarImagem.TabIndex = 12;
+            btnCarregarImagem.Text = "Carregar";
+            btnCarregarImagem.UseVisualStyleBackColor = true;
+            btnCarregarImagem.Click += btnCarregarImagem_Click;
             // 
             // Cadastro
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(255, 128, 128);
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(660, 441);
+            Controls.Add(btnCarregarImagem);
+            Controls.Add(label4);
+            Controls.Add(pictureBox1);
+            Controls.Add(btnExcluir);
             Controls.Add(btnCancelaCadastro);
             Controls.Add(btnConfirmaCadastro);
             Controls.Add(txtAltura);
@@ -137,6 +184,7 @@
             Controls.Add(txtNome);
             Name = "Cadastro";
             Text = "Cadastro";
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -152,5 +200,9 @@
         private TextBox txtAltura;
         private Button btnConfirmaCadastro;
         private Button btnCancelaCadastro;
+        private Button btnExcluir;
+        private PictureBox pictureBox1;
+        private Label label4;
+        private Button btnCarregarImagem;
     }
 }

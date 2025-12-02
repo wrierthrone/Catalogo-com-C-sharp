@@ -12,6 +12,7 @@ namespace Colecao_11_24
         public string nome;
         public int idade;
         public float altura;
+        public Image imagem;
         
         public Carecas(string nome)
         {

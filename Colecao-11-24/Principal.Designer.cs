@@ -34,7 +34,6 @@
             ColunaIdade = new ColumnHeader();
             ColunaAltura = new ColumnHeader();
             btnCadastro = new Button();
-            btnAtualizar = new Button();
             btnDeletar = new Button();
             SuspendLayout();
             // 
@@ -57,6 +56,7 @@
             listView.TabIndex = 1;
             listView.UseCompatibleStateImageBehavior = false;
             listView.View = View.Details;
+            listView.DoubleClick += listView_SelectedIndexClick;
             // 
             // colunaNome
             // 
@@ -74,7 +74,7 @@
             // btnCadastro
             // 
             btnCadastro.Font = new Font("Segoe UI", 19F);
-            btnCadastro.Location = new Point(541, 74);
+            btnCadastro.Location = new Point(541, 91);
             btnCadastro.Name = "btnCadastro";
             btnCadastro.Size = new Size(145, 96);
             btnCadastro.TabIndex = 2;
@@ -82,20 +82,10 @@
             btnCadastro.UseVisualStyleBackColor = true;
             btnCadastro.Click += btnCadastro_Click;
             // 
-            // btnAtualizar
-            // 
-            btnAtualizar.Font = new Font("Segoe UI", 19F);
-            btnAtualizar.Location = new Point(541, 195);
-            btnAtualizar.Name = "btnAtualizar";
-            btnAtualizar.Size = new Size(145, 96);
-            btnAtualizar.TabIndex = 3;
-            btnAtualizar.Text = "Atualizar Registro";
-            btnAtualizar.UseVisualStyleBackColor = true;
-            // 
             // btnDeletar
             // 
             btnDeletar.Font = new Font("Segoe UI", 19F);
-            btnDeletar.Location = new Point(541, 316);
+            btnDeletar.Location = new Point(541, 261);
             btnDeletar.Name = "btnDeletar";
             btnDeletar.RightToLeft = RightToLeft.Yes;
             btnDeletar.Size = new Size(145, 96);
@@ -109,7 +99,6 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
             Controls.Add(btnDeletar);
-            Controls.Add(btnAtualizar);
             Controls.Add(btnCadastro);
             Controls.Add(listView);
             Controls.Add(label1);
@@ -128,7 +117,6 @@
         private ColumnHeader ColunaIdade;
         private ColumnHeader ColunaAltura;
         private Button btnCadastro;
-        private Button btnAtualizar;
         private Button btnDeletar;
     }
 }
