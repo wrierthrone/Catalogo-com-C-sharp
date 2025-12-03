@@ -36,9 +36,17 @@ namespace Colecao_11_24
 
                 pictureBox1.Image = carecaSelecionado.imagem;
 
+                btnExcluir.Visible = true;
+
+                btnConfirmaCadastro.Text = "Salvar Alterações";
+
             }
         }
 
+        private void Cadastro_Load(object sender, EventArgs e)
+        {
+            txtNome.Select();
+        }
         private void btnCancelaCadastro_Click(object sender, EventArgs e)
         {
             Close();
@@ -84,21 +92,23 @@ namespace Colecao_11_24
             careca.imagem = pictureBox1.Image;
             Close();
         }
+
+        private void btnCarregarImagem_Click(object sender, EventArgs e)
+        {
+            OpenFileDialog fileDialog = new OpenFileDialog();
+            fileDialog.Filter = "Arquivos de imagem|*.jpg;*.jpeg;*.png;*.bmp;*.gif;*.avif";
+            if (fileDialog.ShowDialog() == DialogResult.OK)
+            {
+                Bitmap imagem = new Bitmap(fileDialog.FileName);
+                pictureBox1.Image = imagem;
+
+            }
+        }
+
         private void btnExcluir_Click(object sender, EventArgs e)
         {
             lista.RemoveAt(indice);
             Close();
-        }
-        private void btnCarregarImagem_Click(object sender, EventArgs e)
-        {
-            OpenFileDialog fileDialog = new OpenFileDialog();
-            fileDialog.Filter = "Arquivos de imagem|*.jpg;*.jpeg;*.png;*.bmp;*.gif";
-            if(fileDialog.ShowDialog() == DialogResult.OK)
-            {
-                Bitmap imagem = new Bitmap(fileDialog.FileName);
-                pictureBox1.Image = imagem;
-                
-            }
         }
     }
 }

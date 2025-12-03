@@ -1,3 +1,5 @@
+
+
 namespace Colecao_11_24
 {
     public partial class Principal : Form
@@ -11,19 +13,19 @@ namespace Colecao_11_24
         private void Principal_Load(object sender, EventArgs e)
         {
             lista.Add(new Carecas("Gru"));
-            lista.Add(new Carecas("Kuririn"));
-            lista.Add(new Carecas("Tenshinham"));
-            lista.Add(new Carecas("Alexandre de Moraes"));
-
 
             AtualizarLista();
         }
         void AtualizarLista()
         {
-            listView.Items.Clear();
-            foreach (var item in lista)
+            lvlCareca.Items.Clear();
+            foreach (Carecas item in lista)
             {
-                listView.Items.Add(new ListViewItem(item.nome, item.idade));
+                ListViewItem lvi = new ListViewItem(item.nome);
+                lvi.SubItems.Add(item.idade.ToString());
+                lvi.SubItems.Add(item.altura.ToString());
+
+                lvlCareca.Items.Add(lvi);
             }
 
         }
@@ -37,10 +39,18 @@ namespace Colecao_11_24
 
         private void listView_SelectedIndexClick(object sender, EventArgs e)
         {
-            int indice = listView.SelectedIndices[0];
+            int indice = lvlCareca.SelectedIndices[0];
             Cadastro cadastro = new Cadastro(lista, indice);
             cadastro.ShowDialog();
             AtualizarLista();
+        }
+
+        private void lvlCareca_Click(object sender, EventArgs e)
+        {
+            int indice = lvlCareca.SelectedIndices[0];
+            Carecas careca = lista[indice];
+            pictureBox1.Image = careca.imagem;
+            
         }
     }
 }

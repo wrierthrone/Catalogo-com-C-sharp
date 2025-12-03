@@ -28,83 +28,103 @@
         /// </summary>
         private void InitializeComponent()
         {
+            ListViewItem listViewItem1 = new ListViewItem("");
             label1 = new Label();
-            listView = new ListView();
+            lvlCareca = new ListView();
             colunaNome = new ColumnHeader();
-            ColunaIdade = new ColumnHeader();
-            ColunaAltura = new ColumnHeader();
+            colunaIdade = new ColumnHeader();
+            colunaAltura = new ColumnHeader();
             btnCadastro = new Button();
-            btnDeletar = new Button();
+            pictureBox1 = new PictureBox();
+            label2 = new Label();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 30F, FontStyle.Bold);
+            label1.Font = new Font("Malgun Gothic", 30F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.Location = new Point(41, 18);
             label1.Name = "label1";
-            label1.Size = new Size(246, 54);
+            label1.Size = new Size(255, 54);
             label1.TabIndex = 0;
             label1.Text = "Top Carecas";
             // 
-            // listView
+            // lvlCareca
             // 
-            listView.Columns.AddRange(new ColumnHeader[] { colunaNome, ColunaIdade, ColunaAltura });
-            listView.Location = new Point(41, 91);
-            listView.Name = "listView";
-            listView.Size = new Size(396, 329);
-            listView.TabIndex = 1;
-            listView.UseCompatibleStateImageBehavior = false;
-            listView.View = View.Details;
-            listView.DoubleClick += listView_SelectedIndexClick;
+            lvlCareca.Columns.AddRange(new ColumnHeader[] { colunaNome, colunaIdade, colunaAltura });
+            lvlCareca.Font = new Font("Malgun Gothic", 9F);
+            lvlCareca.FullRowSelect = true;
+            lvlCareca.GridLines = true;
+            lvlCareca.Items.AddRange(new ListViewItem[] { listViewItem1 });
+            lvlCareca.Location = new Point(41, 91);
+            lvlCareca.Name = "lvlCareca";
+            lvlCareca.Size = new Size(323, 296);
+            lvlCareca.TabIndex = 1;
+            lvlCareca.UseCompatibleStateImageBehavior = false;
+            lvlCareca.View = View.Details;
+            lvlCareca.Click += lvlCareca_Click;
+            lvlCareca.DoubleClick += listView_SelectedIndexClick;
             // 
             // colunaNome
             // 
             colunaNome.Text = "Nome";
             colunaNome.Width = 200;
             // 
-            // ColunaIdade
+            // colunaIdade
             // 
-            ColunaIdade.Text = "Idade";
+            colunaIdade.Text = "Idade";
             // 
-            // ColunaAltura
+            // colunaAltura
             // 
-            ColunaAltura.Text = "Altura";
+            colunaAltura.Text = "Altura";
             // 
             // btnCadastro
             // 
-            btnCadastro.Font = new Font("Segoe UI", 19F);
-            btnCadastro.Location = new Point(541, 91);
+            btnCadastro.Font = new Font("Malgun Gothic", 18.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnCadastro.Location = new Point(41, 429);
             btnCadastro.Name = "btnCadastro";
-            btnCadastro.Size = new Size(145, 96);
+            btnCadastro.Size = new Size(277, 63);
             btnCadastro.TabIndex = 2;
             btnCadastro.Text = "Cadastrar Novo Item";
             btnCadastro.UseVisualStyleBackColor = true;
             btnCadastro.Click += btnCadastro_Click;
             // 
-            // btnDeletar
+            // pictureBox1
             // 
-            btnDeletar.Font = new Font("Segoe UI", 19F);
-            btnDeletar.Location = new Point(541, 261);
-            btnDeletar.Name = "btnDeletar";
-            btnDeletar.RightToLeft = RightToLeft.Yes;
-            btnDeletar.Size = new Size(145, 96);
-            btnDeletar.TabIndex = 4;
-            btnDeletar.Text = "Deletar Registro";
-            btnDeletar.UseVisualStyleBackColor = true;
+            pictureBox1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            pictureBox1.InitialImage = null;
+            pictureBox1.Location = new Point(431, 91);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(369, 401);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 3;
+            pictureBox1.TabStop = false;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Malgun Gothic", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.Location = new Point(41, 390);
+            label2.Name = "label2";
+            label2.Size = new Size(137, 15);
+            label2.TabIndex = 4;
+            label2.Text = "Duplo clique para editar";
             // 
             // Principal
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
-            Controls.Add(btnDeletar);
+            ClientSize = new Size(866, 540);
+            Controls.Add(label2);
+            Controls.Add(pictureBox1);
             Controls.Add(btnCadastro);
-            Controls.Add(listView);
+            Controls.Add(lvlCareca);
             Controls.Add(label1);
             Name = "Principal";
-            Text = "Principal";
+            Text = "Carecas";
             Load += Principal_Load;
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -112,11 +132,12 @@
         #endregion
 
         private Label label1;
-        private ListView listView;
+        private ListView lvlCareca;
         private ColumnHeader colunaNome;
-        private ColumnHeader ColunaIdade;
-        private ColumnHeader ColunaAltura;
+        private ColumnHeader colunaIdade;
+        private ColumnHeader colunaAltura;
         private Button btnCadastro;
-        private Button btnDeletar;
+        private PictureBox pictureBox1;
+        private Label label2;
     }
 }
