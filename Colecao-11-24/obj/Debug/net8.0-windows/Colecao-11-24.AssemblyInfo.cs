@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Colecao-11-24")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+57ee0bb7d8ae56f05dc4a4fb98fd448903405554")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c3e9eafb7cac5802f57ca67856d1c448674eb6cc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Colecao-11-24")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Colecao-11-24")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

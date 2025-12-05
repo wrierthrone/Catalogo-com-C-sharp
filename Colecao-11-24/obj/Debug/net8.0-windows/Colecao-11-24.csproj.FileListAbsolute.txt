@@ -60,3 +60,4 @@ C:\Users\gusta\Documents\C#\Catalogo-com-C-sharp\Colecao-11-24\bin\Debug\net8.0-
 C:\Users\gusta\Documents\C#\Catalogo-com-C-sharp\Colecao-11-24\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
 C:\Users\gusta\Documents\C#\Catalogo-com-C-sharp\Colecao-11-24\obj\Debug\net8.0-windows\Colecao-11-24.csproj.AssemblyReference.cache
 C:\Users\gusta\Documents\C#\Catalogo-com-C-sharp\Colecao-11-24\obj\Debug\net8.0-windows\Colecao-.4A79BECC.Up2Date
+C:\Users\gusta\Documents\C#\Catalogo-com-C-sharp\Colecao-11-24\bin\Debug\net8.0-windows\Dapper.dll

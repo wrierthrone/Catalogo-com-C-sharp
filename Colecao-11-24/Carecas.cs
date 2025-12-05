@@ -9,9 +9,9 @@ namespace Colecao_11_24
     public class Carecas
     {
         // Atributos
-        public string nome;
-        public int idade;
-        public float altura;
+        public string nome { get; set; }
+        public int idade { get; set; }
+        public float altura { get; set; }
         public Image imagem;
         
         public Carecas(string nome)

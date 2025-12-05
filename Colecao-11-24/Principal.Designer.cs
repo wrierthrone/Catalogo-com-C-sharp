@@ -63,6 +63,7 @@
             lvlCareca.TabIndex = 1;
             lvlCareca.UseCompatibleStateImageBehavior = false;
             lvlCareca.View = View.Details;
+            lvlCareca.SelectedIndexChanged += lvlCareca_SelectedIndexChanged;
             lvlCareca.Click += lvlCareca_Click;
             lvlCareca.DoubleClick += listView_SelectedIndexClick;
             // 
