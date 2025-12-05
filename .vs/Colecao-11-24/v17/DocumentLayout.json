@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\gusta\\Documents\\C#\\Catalogo-com-C-sharp\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D5A20A4A-1655-4046-91B2-4638F7F0EEAC}|Colecao-11-24\\Colecao-11-24.csproj|C:\\Users\\gusta\\Documents\\C#\\Catalogo-com-C-sharp\\colecao-11-24\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D5A20A4A-1655-4046-91B2-4638F7F0EEAC}|Colecao-11-24\\Colecao-11-24.csproj|solutionrelative:colecao-11-24\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D5A20A4A-1655-4046-91B2-4638F7F0EEAC}|Colecao-11-24\\Colecao-11-24.csproj|c:\\users\\gusta\\documents\\c#\\catalogo-com-c-sharp\\colecao-11-24\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D5A20A4A-1655-4046-91B2-4638F7F0EEAC}|Colecao-11-24\\Colecao-11-24.csproj|solutionrelative:colecao-11-24\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{D5A20A4A-1655-4046-91B2-4638F7F0EEAC}|Colecao-11-24\\Colecao-11-24.csproj|c:\\users\\gusta\\documents\\c#\\catalogo-com-c-sharp\\colecao-11-24\\carecas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D5A20A4A-1655-4046-91B2-4638F7F0EEAC}|Colecao-11-24\\Colecao-11-24.csproj|solutionrelative:colecao-11-24\\carecas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D5A20A4A-1655-4046-91B2-4638F7F0EEAC}|Colecao-11-24\\Colecao-11-24.csproj|C:\\Users\\gusta\\Documents\\C#\\Catalogo-com-C-sharp\\colecao-11-24\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D5A20A4A-1655-4046-91B2-4638F7F0EEAC}|Colecao-11-24\\Colecao-11-24.csproj|solutionrelative:colecao-11-24\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D5A20A4A-1655-4046-91B2-4638F7F0EEAC}|Colecao-11-24\\Colecao-11-24.csproj|C:\\Users\\gusta\\Documents\\C#\\Catalogo-com-C-sharp\\colecao-11-24\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
@@ -30,24 +30,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Cadastro.cs [Projeto]",
+              "Title": "Cadastro.cs [Design]",
               "DocumentMoniker": "C:\\Users\\gusta\\Documents\\C#\\Catalogo-com-C-sharp\\Colecao-11-24\\Cadastro.cs",
               "RelativeDocumentMoniker": "Colecao-11-24\\Cadastro.cs",
-              "ToolTip": "C:\\Users\\gusta\\Documents\\C#\\Catalogo-com-C-sharp\\Colecao-11-24\\Cadastro.cs [Projeto]",
-              "RelativeToolTip": "Colecao-11-24\\Cadastro.cs [Projeto]",
+              "ToolTip": "C:\\Users\\gusta\\Documents\\C#\\Catalogo-com-C-sharp\\Colecao-11-24\\Cadastro.cs [Design]",
+              "RelativeToolTip": "Colecao-11-24\\Cadastro.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-01T23:58:31.102Z",
               "IsPinned": true,
-              "EditorCaption": " [Projeto]"
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Principal.cs [Projeto]",
               "DocumentMoniker": "C:\\Users\\gusta\\Documents\\C#\\Catalogo-com-C-sharp\\Colecao-11-24\\Principal.cs",
               "RelativeDocumentMoniker": "Colecao-11-24\\Principal.cs",
@@ -60,15 +60,19 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
             },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Carecas.cs",
               "DocumentMoniker": "C:\\Users\\gusta\\Documents\\C#\\Catalogo-com-C-sharp\\Colecao-11-24\\Carecas.cs",
               "RelativeDocumentMoniker": "Colecao-11-24\\Carecas.cs",
@@ -76,12 +80,11 @@
               "RelativeToolTip": "Colecao-11-24\\Carecas.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAbAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T22:21:47.574Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T22:21:47.574Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Principal.cs",
               "DocumentMoniker": "C:\\Users\\gusta\\Documents\\C#\\Catalogo-com-C-sharp\\Colecao-11-24\\Principal.cs",
               "RelativeDocumentMoniker": "Colecao-11-24\\Principal.cs",
@@ -89,18 +92,17 @@
               "RelativeToolTip": "Colecao-11-24\\Principal.cs",
               "ViewState": "AQIAAD8AAAAAAAAAAAA4wAwAAAAxAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-01T22:17:20.231Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-01T22:17:20.231Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Cadastro.cs",
               "DocumentMoniker": "C:\\Users\\gusta\\Documents\\C#\\Catalogo-com-C-sharp\\Colecao-11-24\\Cadastro.cs",
               "RelativeDocumentMoniker": "Colecao-11-24\\Cadastro.cs",
               "ToolTip": "C:\\Users\\gusta\\Documents\\C#\\Catalogo-com-C-sharp\\Colecao-11-24\\Cadastro.cs",
               "RelativeToolTip": "Colecao-11-24\\Cadastro.cs",
-              "ViewState": "AQIAAGQAAAAAAAAAAAAkwEQAAAARAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-01T22:14:00.797Z",
               "EditorCaption": ""
